@@ -1,0 +1,302 @@
+{
+    "olma": {
+        "price": 20123,
+        "quantity": 54,
+        "Like": 0,
+        "in_basket": false
+    },
+    "banan": {
+        "price": 49211,
+        "quantity": 22,
+        "Like": 0,
+        "in_basket": false
+    },
+    "uzum": {
+        "price": 16345,
+        "quantity": 71,
+        "Like": 0,
+        "in_basket": false
+    },
+    "shaftoli": {
+        "price": 31200,
+        "quantity": 19,
+        "Like": 0,
+        "in_basket": false
+    },
+    "anor": {
+        "price": 27550,
+        "quantity": 35,
+        "Like": 0,
+        "in_basket": false
+    },
+    "behi": {
+        "price": 40444,
+        "quantity": 11,
+        "Like": 0,
+        "in_basket": false
+    },
+    "apelsin": {
+        "price": 35670,
+        "quantity": 62,
+        "Like": 0,
+        "in_basket": false
+    },
+    "mandarin": {
+        "price": 21500,
+        "quantity": 49,
+        "Like": 0,
+        "in_basket": false
+    },
+    "limon": {
+        "price": 46000,
+        "quantity": 33,
+        "Like": 0,
+        "in_basket": false
+    },
+    "kivi": {
+        "price": 27666,
+        "quantity": 28,
+        "Like": 0,
+        "in_basket": false
+    },
+    "gilos": {
+        "price": 39999,
+        "quantity": 65,
+        "Like": 0,
+        "in_basket": false
+    },
+    "qulupnay": {
+        "price": 23500,
+        "quantity": 52,
+        "Like": 0,
+        "in_basket": false
+    },
+    "malina": {
+        "price": 32000,
+        "quantity": 13,
+        "Like": 0,
+        "in_basket": false
+    },
+    "nok": {
+        "price": 28000,
+        "quantity": 40,
+        "Like": 1,
+        "in_basket": false
+    },
+    "qovun": {
+        "price": 26000,
+        "quantity": 60,
+        "Like": 0,
+        "in_basket": false
+    },
+    "tarvuz": {
+        "price": 15000,
+        "quantity": 95,
+        "Like": 0,
+        "in_basket": false
+    },
+    "xurmo": {
+        "price": 42000,
+        "quantity": 21,
+        "Like": 0,
+        "in_basket": false
+    },
+    "sabzi": {
+        "price": 10000,
+        "quantity": 87,
+        "Like": 0,
+        "in_basket": false
+    },
+    "kartoshka": {
+        "price": 12000,
+        "quantity": 100,
+        "Like": 0,
+        "in_basket": false
+    },
+    "piyoz": {
+        "price": 8000,
+        "quantity": 76,
+        "Like": 0,
+        "in_basket": false
+    },
+    "sarimsoq": {
+        "price": 15000,
+        "quantity": 33,
+        "Like": 0,
+        "in_basket": false
+    },
+    "bodring": {
+        "price": 17000,
+        "quantity": 64,
+        "Like": 0,
+        "in_basket": false
+    },
+    "pomidor": {
+        "price": 20000,
+        "quantity": 59,
+        "Like": 0,
+        "in_basket": false
+    },
+    "baqlajon": {
+        "price": 18000,
+        "quantity": 25,
+        "Like": 0,
+        "in_basket": false
+    },
+    "qalampir": {
+        "price": 19500,
+        "quantity": 44,
+        "Like": 0,
+        "in_basket": false
+    },
+    "karam": {
+        "price": 16000,
+        "quantity": 72,
+        "Like": 0,
+        "in_basket": false
+    },
+    "ismaloq": {
+        "price": 9000,
+        "quantity": 38,
+        "Like": 0,
+        "in_basket": false
+    },
+    "shivit": {
+        "price": 7000,
+        "quantity": 50,
+        "Like": 0,
+        "in_basket": false
+    },
+    "salat": {
+        "price": 11000,
+        "quantity": 27,
+        "Like": 0,
+        "in_basket": false
+    },
+    "rediska": {
+        "price": 8500,
+        "quantity": 61,
+        "Like": 0,
+        "in_basket": false
+    },
+    "no'xat": {
+        "price": 25000,
+        "quantity": 36,
+        "Like": 0,
+        "in_basket": false
+    },
+    "loviya": {
+        "price": 28000,
+        "quantity": 58,
+        "Like": 0,
+        "in_basket": false
+    },
+    "mosh": {
+        "price": 26000,
+        "quantity": 48,
+        "Like": 0,
+        "in_basket": false
+    },
+    "grechka": {
+        "price": 30000,
+        "quantity": 34,
+        "Like": 0,
+        "in_basket": false
+    },
+    "guruch": {
+        "price": 22000,
+        "quantity": 89,
+        "Like": 0,
+        "in_basket": false
+    },
+    "arpa": {
+        "price": 21000,
+        "quantity": 43,
+        "Like": 0,
+        "in_basket": false
+    },
+    "jo'xori": {
+        "price": 23000,
+        "quantity": 53,
+        "Like": 0,
+        "in_basket": false
+    },
+    "jiyda": {
+        "price": 19500,
+        "quantity": 22,
+        "Like": 0,
+        "in_basket": false
+    },
+    "olcha": {
+        "price": 25000,
+        "quantity": 37,
+        "Like": 0,
+        "in_basket": false
+    },
+    "anjir": {
+        "price": 27000,
+        "quantity": 19,
+        "Like": 0,
+        "in_basket": false
+    },
+    "bodom": {
+        "price": 40000,
+        "quantity": 24,
+        "Like": 0,
+        "in_basket": false
+    },
+    "yong'oq": {
+        "price": 38000,
+        "quantity": 28,
+        "Like": 0,
+        "in_basket": false
+    },
+    "pista": {
+        "price": 42000,
+        "quantity": 32,
+        "Like": 0,
+        "in_basket": false
+    },
+    "non": {
+        "price": 5000,
+        "quantity": 80,
+        "Like": 0,
+        "in_basket": false
+    },
+    "patir": {
+        "price": 7000,
+        "quantity": 55,
+        "Like": 0,
+        "in_basket": false
+    },
+    "tandir_non": {
+        "price": 6000,
+        "quantity": 62,
+        "Like": 0,
+        "in_basket": false
+    },
+    "sut": {
+        "price": 12000,
+        "quantity": 70,
+        "Like": 0,
+        "in_basket": false
+    },
+    "qatiq": {
+        "price": 10000,
+        "quantity": 65,
+        "Like": 0,
+        "in_basket": false
+    },
+    "tuxum": {
+        "price": 1500,
+        "quantity": 90,
+        "Like": 0,
+        "in_basket": false
+    },
+    "asal": {
+        "price": 45000,
+        "quantity": 17,
+        "Like": 0,
+        "in_basket": false
+    }
+}

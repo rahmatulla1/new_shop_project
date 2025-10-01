@@ -1,0 +1,18 @@
+{
+    "Qondoy": {
+        "olma": {
+            "quantity": 1,
+            "total": 20123
+        },
+        "nok": {
+            "quantity": 1,
+            "total": 28000
+        }
+    },
+    "Men": {
+        "nok": {
+            "quantity": 2,
+            "total": 56000
+        }
+    }
+}
